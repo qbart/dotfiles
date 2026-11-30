@@ -2,6 +2,7 @@
 number = 10
 theme = "lighthaus"
 ssh_theme = "pascal"
+clipboard = true
 
 [keys]
 leader = " "
