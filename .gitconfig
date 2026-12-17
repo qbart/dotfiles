@@ -4,7 +4,7 @@
 	signingkey = A63B5B96B64B14A5881E034E3BEB5D856985D0D5
 
 [core]
-    pager = delta 
+    pager = delta
 
 [interactive]
     diffFilter = delta --color-only
@@ -13,7 +13,7 @@
     ff = only
 
 [init]
-    defaultBranch = master
+    defaultBranch = main
 
 [delta]
     navigate = true  # use n and N to move between diff sections
